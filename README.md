@@ -57,3 +57,10 @@ This project is developed collaboratively by a two-person team. Both team member
 ## Project Status
 
 The project is currently under development. Model evaluation, system integration, and implementation activities are ongoing.
+## Documentation
+
+Design documents are in the `documentation/` folder:
+
+- `documentation/diagrams/`: use case, sequence, class, ER, deployment, system architecture, RAG and SDLC diagrams
+- `documentation/thesis/`: thesis draft
+- `documentation/presentation/`: project presentation
